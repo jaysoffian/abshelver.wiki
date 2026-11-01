@@ -1,7 +1,7 @@
 Example layout as created by this program (according to `metadata.json` written by Audiobookshelf in each audiobook directory):
 
 ```
-/AudioBooks/
+/Audiobooks/
 ├── Alasdair Gray
 │   └── Poor Things {Russ Bain, Kathryn Drysdale}
 │       └── Poor Things {Russ Bain, Kathryn Drysdale} - Alasdair Gray.mp3
@@ -67,23 +67,23 @@ Example layout as created by this program (according to `metadata.json` written 
 │   └── Lucky {Soneela Nankani}
 │       └── Lucky {Soneela Nankani} - Marissa Stapley.mp3
 ├── Martha Wells
-│   └── Murderbot Diaries
+│   └── Murderbot
 │       ├── 1. All Systems Red {Kevin R. Free}
-│       │   └── Murderbot Diaries 1 - All Systems Red {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 1 - All Systems Red {Kevin R. Free} - Martha Wells.m4b
 │       ├── 2. Artificial Condition {Kevin R. Free}
-│       │   └── Murderbot Diaries 2 - Artificial Condition {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 2 - Artificial Condition {Kevin R. Free} - Martha Wells.m4b
 │       ├── 3. Rogue Protocol {Kevin R. Free}
-│       │   └── Murderbot Diaries 3 - Rogue Protocol {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 3 - Rogue Protocol {Kevin R. Free} - Martha Wells.m4b
 │       ├── 4. Exit Strategy {Kevin R. Free}
-│       │   └── Murderbot Diaries 4 - Exit Strategy {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 4 - Exit Strategy {Kevin R. Free} - Martha Wells.m4b
 │       ├── 5. Network Effect {Kevin R. Free}
-│       │   └── Murderbot Diaries 5 - Network Effect {Kevin R. Free} - Martha Wells.mp3
+│       │   └── Murderbot 5 - Network Effect {Kevin R. Free} - Martha Wells.mp3
 │       ├── 6. Fugitive Telemetry {Kevin R. Free}
-│       │   └── Murderbot Diaries 6 - Fugitive Telemetry {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 6 - Fugitive Telemetry {Kevin R. Free} - Martha Wells.m4b
 │       ├── 7. System Collapse {Kevin R. Free}
-│       │   └── Murderbot Diaries 7 - System Collapse {Kevin R. Free} - Martha Wells.m4b
+│       │   └── Murderbot 7 - System Collapse {Kevin R. Free} - Martha Wells.m4b
 │       └── 8. Platform Decay {Kevin R. Free}
-│           └── Murderbot Diaries 8 - Platform Decay {Kevin R. Free} - Martha Wells.m4b
+│           └── Murderbot 8 - Platform Decay {Kevin R. Free} - Martha Wells.m4b
 ├── Matt Dinniman
 │   ├── Dungeon Crawler Carl
 │   │   └── 1. Dungeon Crawler Carl {Jeff Hays}
@@ -108,6 +108,7 @@ Example layout as created by this program (according to `metadata.json` written 
 │       └── The Dog Stars {Mark Deakins} - Peter Heller.m4b
 ├── Robert A. Heinlein
 │   └── All You Zombies {Paul Lawley-Jones}
+│       └── All You Zombies {Paul Lawley-Jones} - Robert A. Heinlein.aac
 ├── Sarah Wynn-Williams
 │   └── Careless People {Sarah Wynn-Williams}
 │       └── Careless People {Sarah Wynn-Williams} - Sarah Wynn-Williams.m4b
