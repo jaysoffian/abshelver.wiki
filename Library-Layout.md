@@ -1,5 +1,3 @@
-Welcome to the abshelver wiki!
-
 Example layout as created by this program (according to `metadata.json` written by Audiobookshelf in each audiobook directory):
 
 ```
