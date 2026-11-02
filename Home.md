@@ -1,6 +1,6 @@
 ## UI Demo
 
-https://github.com/user-attachments/assets/ec0ede60-6cfb-40f8-919b-c67226096820
+https://github.com/user-attachments/assets/b2e0c90f-0444-43bf-a849-dd4991dc8dba
 
 ## Library Layout
 
