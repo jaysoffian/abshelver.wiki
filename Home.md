@@ -1,5 +1,3 @@
-# UI Walkthrough
-
 <img width="600" alt="01-library-empty" src="https://github.com/user-attachments/assets/620740ea-92dc-419f-8244-ffc8ee38340f" />
 <img width="600" alt="02-organize-empty" src="https://github.com/user-attachments/assets/314eb51e-6760-4188-8939-112a3c1c2344" />
 <img width="600" alt="03-import-list" src="https://github.com/user-attachments/assets/02a9ee20-a1d2-4301-88ce-d852151f3681" />
